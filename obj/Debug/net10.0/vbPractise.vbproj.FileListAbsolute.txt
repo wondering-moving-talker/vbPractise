@@ -1,0 +1,15 @@
+/workspaces/vbPractise/bin/Debug/net10.0/vbPractise
+/workspaces/vbPractise/bin/Debug/net10.0/vbPractise.deps.json
+/workspaces/vbPractise/bin/Debug/net10.0/vbPractise.runtimeconfig.json
+/workspaces/vbPractise/bin/Debug/net10.0/vbPractise.dll
+/workspaces/vbPractise/bin/Debug/net10.0/vbPractise.pdb
+/workspaces/vbPractise/obj/Debug/net10.0/vbPractise.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/vbPractise/obj/Debug/net10.0/vbPractise.AssemblyInfoInputs.cache
+/workspaces/vbPractise/obj/Debug/net10.0/vbPractise.AssemblyInfo.vb
+/workspaces/vbPractise/obj/Debug/net10.0/vbPractise.vbproj.CoreCompileInputs.cache
+/workspaces/vbPractise/obj/Debug/net10.0/vbPractise.sourcelink.json
+/workspaces/vbPractise/obj/Debug/net10.0/vbPractise.dll
+/workspaces/vbPractise/obj/Debug/net10.0/refint/vbPractise.dll
+/workspaces/vbPractise/obj/Debug/net10.0/vbPractise.pdb
+/workspaces/vbPractise/obj/Debug/net10.0/vbPractise.genruntimeconfig.cache
+/workspaces/vbPractise/obj/Debug/net10.0/ref/vbPractise.dll
